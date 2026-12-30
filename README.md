@@ -51,9 +51,8 @@ LLM 기반 서비스, AI Agent, 검색·추천 시스템 및 업무 자동화에
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
 <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white">
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
 <br/>
-<img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
 <img src="https://img.shields.io/badge/Alembic-6B7280?style=for-the-badge">
 
 <br/>
@@ -87,15 +86,6 @@ LLM 기반 서비스, AI Agent, 검색·추천 시스템 및 업무 자동화에
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge">
 <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white">
 <img src="https://img.shields.io/badge/WebSquare5-2563EB?style=for-the-badge">
-
-<br/>
-
-## ☁️ Infrastructure
-
-<img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=for-the-badge">
-<img src="https://img.shields.io/badge/AWS%20S3-569A31?style=for-the-badge">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white">
 
 <br/>
 
